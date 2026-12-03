@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/toaweme/codeview:0.1.1
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/repos:ro
+    restart: unless-stopped
